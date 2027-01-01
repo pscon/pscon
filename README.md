@@ -19,7 +19,7 @@
   
 [![Portfolio Badge](https://img.shields.io/badge/Portfolio-0077B5?style=for-the-badge&logo=Portfolio&logoColor=white&link=https://paulekunola.vercel.app/)](https://paulekunola.vercel.app/)
 [![Linkedin Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&link=[https://www.linkedin.com/in/paul-ekunola/](https://www.linkedin.com/in/paul-ekunola/))](https://www.linkedin.com/in/paul-ekunola/)
-[![Twitter Badge](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&link=https://twitter.com/PSCON3)](https://twitter.com/PSCON3)
+<!-- [![Twitter Badge](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&link=https://twitter.com/PSCON3)](https://twitter.com/PSCON3) -->
 [![Hashnode Badge](https://img.shields.io/badge/Hashnode-00C8F8?style=for-the-badge&logo=hashnode&logoColor=white&link=https://hashnode.com/@Pscon)](https://hashnode.com/@Pscon)
 
 </p>
@@ -27,12 +27,13 @@
 
 ### Software Engineer | Open Source Contributor | Technical Writer
 
-- Passionate about creating seamless user experiences with modern frontend technologies.
-- I am committed to excellence and strive for pixel-perfect design and seamless functionality in every project.
-- As an active Open Source contributor, I learn from the community while building tools that benefit the broader tech ecosystem.
-- I enjoy writing technical articles to consolidate my knowledge and share insights with others. You can find my work on [Hashnode](https://hashnode.com/@Pscon).
-- I have mentored aspiring developers in several internships, helping them build successful careers in tech.
-- **Hobbies:** Watching good movies, traveling, and meeting new people.
+- 💻 Software Engineer passionate about building scalable web applications, mobile experiences, and reliable backend systems.
+- 🚀 Interested in software architecture, system design, performance optimisation, and creating exceptional user experiences.
+- 🤖 Exploring AI-powered applications, emerging technologies, and innovative engineering solutions.
+- 🌍 Open Source enthusiast who enjoys collaborating with the developer community and building meaningful solutions.
+- ✍🏾 Technical writer passionate about sharing knowledge and simplifying complex engineering concepts. Find my articles on [Hashnode](https://hashnode.com/@Pscon).
+- 🤝 Passionate about mentoring developers, sharing experiences, and helping others grow in technology.
+- ⚡ **Beyond Code:** Watching movies, travelling, gaming, and meeting new people.
 
 - 📫 **How to reach me:** [Twitter](https://twitter.com/PSCON3) || [LinkedIn](https://www.linkedin.com/in/paul-ekunola/) || Email: ekunolapaul@gmail.com
 
@@ -104,8 +105,15 @@ I'm a Frontend Engineer, [Open-source contributor](https://github.com/pscon), an
 -->
 
 <!-- <img align="center" src="https://github-readme-stats.vercel.app/api?username=pscon&show_icons=true&include_all_commits=true&hide_border=true" alt="Pscon GitHub stats" /> -->
-|  <p><img align="center" src="https://github-readme-stats.vercel.app/api?username=pscon&show_icons=true&locale=en" alt="pscon" /></p> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pscon&langs_count=8&layout=compact&hide_border=true" alt="Pscon GitHub stats" /> |
-| ------------- | ------------- |
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=pscon&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+
+<img width="40%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=pscon&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Top Languages" />
+
+</div>
 
 
 
