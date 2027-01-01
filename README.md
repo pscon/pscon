@@ -27,15 +27,12 @@
 
 ### Software Engineer | Open Source Contributor | Technical Writer
 
-- 💻 Software Engineer passionate about building scalable web applications, mobile experiences, and reliable backend systems.
-- 🚀 Interested in software architecture, system design, performance optimisation, and creating exceptional user experiences.
-- 🤖 Exploring AI-powered applications, emerging technologies, and innovative engineering solutions.
-- 🌍 Open Source enthusiast who enjoys collaborating with the developer community and building meaningful solutions.
-- ✍🏾 Technical writer passionate about sharing knowledge and simplifying complex engineering concepts. Find my articles on [Hashnode](https://hashnode.com/@Pscon).
-- 🤝 Passionate about mentoring developers, sharing experiences, and helping others grow in technology.
-- ⚡ **Beyond Code:** Watching movies, travelling, gaming, and meeting new people.
-
-- 📫 **How to reach me:** [Twitter](https://twitter.com/PSCON3) || [LinkedIn](https://www.linkedin.com/in/paul-ekunola/) || Email: ekunolapaul@gmail.com
+- 💻 Building scalable web, mobile, and backend applications.
+- 🚀 Interested in system design, software architecture, and AI.
+- 🌱 Open Source enthusiast, technical writer, and developer mentor.
+- ✍🏾 Sharing what I learn on [Hashnode](https://hashnode.com/@Pscon).
+- ⚡ Beyond code: Movies, travelling, and gaming.
+- 📫 Connect with me: [LinkedIn](https://www.linkedin.com/in/paul-ekunola/) | [Twitter](https://twitter.com/PSCON3) | [Email](mailto:ekunolapaul@gmail.com).
 
 For more about my work, check out my [PORTFOLIO](https://paulekunola.vercel.app/).
 
