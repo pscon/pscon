@@ -13,14 +13,14 @@
 
 
 
-#  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="20px"> Ekunola Paul Oluwapelumi
+<!-- #  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="20px"> Ekunola Paul Oluwapelumi -->
 
 <p align="center">
   
 [![Portfolio Badge](https://img.shields.io/badge/Portfolio-0077B5?style=for-the-badge&logo=Portfolio&logoColor=white&link=https://paulekunola.vercel.app/)](https://paulekunola.vercel.app/)
 [![Linkedin Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&link=[https://www.linkedin.com/in/paul-ekunola/](https://www.linkedin.com/in/paul-ekunola/))](https://www.linkedin.com/in/paul-ekunola/)
-<!-- [![Twitter Badge](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&link=https://twitter.com/PSCON3)](https://twitter.com/PSCON3) -->
 [![Hashnode Badge](https://img.shields.io/badge/Hashnode-00C8F8?style=for-the-badge&logo=hashnode&logoColor=white&link=https://hashnode.com/@Pscon)](https://hashnode.com/@Pscon)
+<!-- [![Twitter Badge](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&link=https://twitter.com/PSCON3)](https://twitter.com/PSCON3) -->
 
 </p>
 
