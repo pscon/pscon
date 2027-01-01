@@ -8,7 +8,8 @@
 
 <!-- <h2 align="center"> Hey there, I'm Ekunola Paul 👋🏾</h2> -->
 
-# <img src="https://github.com/user-attachments/assets/34d1cf07-35c1-4be8-b773-f55c7688df50" alt="Profile Banner" width="100%" />
+# <img src="https://github.com/user-attachm<img width="1200" height="320" alt="github-banner" src="https://github.com/user-attachments/assets/1c507624-44d6-4094-9cf7-bfba16113142" />
+<!-- ents/assets/34d1cf07-35c1-4be8-b773-f55c7688df50" alt="Profile Banner" width="100%" /> -->
 
 
 
